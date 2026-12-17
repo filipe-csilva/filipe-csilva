@@ -2,104 +2,119 @@
 
 # Olá, eu sou o Filipe Silva 👋
 
-### Desenvolvedor Backend .NET Júnior · C# · ASP.NET Core · SQL
+### `< Desenvolvedor Backend .NET Júnior />`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Desenvolvedor+Backend+.NET;APIs+REST+com+ASP.NET+Core;Entity+Framework+Core+%7C+PostgreSQL+%7C+SQL+Server;Aberto+a+vagas+.NET+J%C3%BAnior" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=C%23+%7C+.NET+%7C+ASP.NET+Core;APIs+REST+com+Entity+Framework+Core;PostgreSQL+%7C+SQL+Server+%7C+Blazor;Aberto+a+vagas+.NET+J%C3%BAnior" />
 
-<a href="https://www.linkedin.com/in/filipepaulocs"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:filipepaulocs@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://cursos.alura.com.br/user/filipe-csilva"><img src="https://img.shields.io/badge/Alura-051933?style=for-the-badge&logo=alura&logoColor=white"></a>
+<p>
+<a href="https://www.linkedin.com/in/filipepaulocs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:filipepaulocs@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://cursos.alura.com.br/user/filipe-csilva"><img src="https://img.shields.io/badge/Alura-1E6BF1?style=for-the-badge&logo=alura&logoColor=white"></a>
+</p>
 
 </div>
 
----
+<br>
 
 ## 💼 Sobre mim
 
-Sou desenvolvedor backend com foco em **C# e .NET**, vindo do suporte técnico a sistemas de gestão (ERP/PDV). Essa experiência me ensinou a investigar problemas a fundo, escrever consultas SQL para análise de dados e entender rotinas fiscais (NFC-e, SAT) do dia a dia do varejo.
+Desenvolvedor backend com foco em **C# e .NET**, com origem no suporte técnico a sistemas de gestão (ERP/PDV) — uma experiência que me ensinou a investigar problemas a fundo, escrever consultas SQL para análise de dados e lidar com rotinas fiscais (NFC-e, SAT) do varejo.
 
 Hoje desenvolvo o **UpSoluctions**, um ecossistema de gestão para comércio e food service: API REST, sistema web em Blazor e aplicativos desktop que consomem a mesma API.
 
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
-- 📚 Mais de **120 cursos concluídos na Alura** (.NET, SQL, testes, arquitetura)
-- 🎯 Em busca de uma vaga de **Desenvolvedor .NET Júnior** (remoto ou João Pessoa-PB)
+```yaml
+localização:  João Pessoa - PB, Brasil
+formação:     Análise e Desenvolvimento de Sistemas (cursando)
+cursos:       120+ concluídos na Alura (.NET, SQL, testes, arquitetura)
+foco:         vaga de Desenvolvedor .NET Júnior (remoto ou João Pessoa)
+```
 
----
+<br>
 
 ## 🚀 Projetos em destaque
 
 ### 🍔 UpSoluctions 2.0 · ERP/PDV web
 Sistema de gestão para comércio e restaurantes.
 - Mesas e comandas com mapa do salão em tempo real
-- Painel da cozinha (Novos, Em preparo, Prontos) com aviso sonoro
+- Painel da cozinha (Novos → Em preparo → Prontos) com aviso sonoro
 - Caixa com PIX por QR Code e confirmação de pagamento
 - Dashboard de vendas, estoque, produção própria e perfis de acesso
 
-`C#` `ASP.NET Core Web API` `EF Core` `Blazor` `.NET Aspire` `PostgreSQL` `JWT`
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/-ASP.NET%20Core-5C2D91?style=flat-square) ![EF Core](https://img.shields.io/badge/-EF%20Core-512BD4?style=flat-square) ![Blazor](https://img.shields.io/badge/-Blazor-512BD4?style=flat-square) ![.NET Aspire](https://img.shields.io/badge/-.NET%20Aspire-512BD4?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square) ![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square)
 
 ### 🖥️ UpSoluctions Terminal e Cozinha · desktop
 Aplicativos **Windows Forms** que consomem a API do UpSoluctions 2.0: um terminal de caixa e um painel de pedidos para a cozinha, com login por token e área administrativa protegida.
 
-`C#` `WinForms` `HttpClient` `REST`
+![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square) ![WinForms](https://img.shields.io/badge/-Windows%20Forms-5C2D91?style=flat-square) ![REST](https://img.shields.io/badge/-REST-025E8C?style=flat-square)
 
 ### 🏋️ UpSoluctions Gym · gestão de academias
 Controle de alunos, planos, mensalidades e gestão por unidade.
 
-`PHP` `Laravel` `MySQL`
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square) ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square)
 
-> Os projetos UpSoluctions são privados; demonstrações e prints estão no meu [LinkedIn](https://www.linkedin.com/in/filipepaulocs).
+> 🔒 Os projetos UpSoluctions são privados. Demonstrações e prints estão no meu **[LinkedIn](https://www.linkedin.com/in/filipepaulocs)**.
 
-### Outros repositórios públicos
-- [Projeto-InventoryPro](https://github.com/filipe-csilva/Projeto-InventoryPro) · controle de estoque
-- [Sistema-Escolar](https://github.com/filipe-csilva/Sistema-Escolar) · gestão escolar
-- [balta-desafio-caca-aos-bugs-2025](https://github.com/filipe-csilva/balta-desafio-caca-aos-bugs-2025) · desafio de correção de bugs do balta.io
-- [Trilha .NET da DIO](https://github.com/filipe-csilva?tab=repositories&q=trilha-net) · fundamentos, POO, API, banco de dados e testes unitários
-
----
-
-## 🛠️ Tecnologias
-
-<div align="center">
-
-**⚙️ Backend**
-`C#` · `.NET` · `ASP.NET Core` · `Entity Framework Core` · `APIs REST` · `JWT` · `Windows Forms` · `PHP/Laravel`
-
-**🗄️ Banco de dados**
-`PostgreSQL` · `SQL Server` · `MySQL`
-
-**🎨 Front-end**
-`Blazor` · `HTML` · `CSS` · `Bootstrap`
-
-**🧰 Ferramentas**
-`Git` · `GitHub` · `Docker` · `Visual Studio` · `VS Code`
-
-**📖 Estudando**
-`Azure DevOps (CI/CD)` · `Clean Architecture` · `Design Patterns`
+**Repositórios públicos:**
+[`Projeto-InventoryPro`](https://github.com/filipe-csilva/Projeto-InventoryPro) · [`Sistema-Escolar`](https://github.com/filipe-csilva/Sistema-Escolar) · [`balta-caça-aos-bugs-2025`](https://github.com/filipe-csilva/balta-desafio-caca-aos-bugs-2025) · [`Trilha .NET (DIO)`](https://github.com/filipe-csilva?tab=repositories&q=trilha-net)
 
 <br>
 
-<img height="42" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,postgres,mysql,blazor,html,css,bootstrap,docker,git,github,visualstudio,vscode" />
+## 🛠️ Tecnologias
 
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**⚙️ Backend**
+<br>
+`C#` `.NET` `ASP.NET Core` `EF Core` `APIs REST` `JWT` `Windows Forms` `PHP/Laravel`
+
+**🗄️ Banco de dados**
+<br>
+`PostgreSQL` `SQL Server` `MySQL`
+
+</td>
+<td valign="top" width="50%">
+
+**🎨 Front-end**
+<br>
+`Blazor` `HTML` `CSS` `Bootstrap`
+
+**🧰 Ferramentas**
+<br>
+`Git` `GitHub` `Docker` `Visual Studio` `VS Code`
+
+</td>
+</tr>
+</table>
+
+**📖 Estudando:** `Azure DevOps (CI/CD)` `Clean Architecture` `Design Patterns`
+
+<div align="center">
+<br>
+<img height="44" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,postgres,mysql,blazor,html,css,bootstrap,docker,git,github,visualstudio,vscode" />
 </div>
 
----
+<br>
 
 ## 📊 GitHub
 
 <div align="center">
-<img height="165" src="https://streak-stats.demolab.com?user=filipe-csilva&theme=tokyonight&hide_border=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filipe-csilva&layout=compact&theme=tokyonight&hide_border=true"/>
-</div>
 
-<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=filipe-csilva&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filipe-csilva&layout=compact&hide_border=true&theme=tokyonight" />
+
+<br><br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/output/github-contribution-grid-snake.svg">
   <img alt="snake animation" src="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/output/github-contribution-grid-snake.svg">
 </picture>
+
 </div>
 
----
+<br>
 
 <div align="center">
 

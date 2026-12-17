@@ -92,7 +92,7 @@ Controle de alunos, planos, mensalidades e gestão por unidade.
 
 <div align="center">
 <br>
-<img height="44" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,postgres,mysql,blazor,html,css,bootstrap,docker,git,github,visualstudio,vscode" />
+<img height="44" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,postgres,mysql,html,css,bootstrap,docker,git,github,visualstudio,vscode" />
 </div>
 
 <br>

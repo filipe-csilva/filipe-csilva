@@ -59,13 +59,28 @@ Controle de alunos, planos, mensalidades e gestão por unidade.
 
 ## 🛠️ Tecnologias
 
-| Área | Ícones | Tecnologias |
-|---|---|---|
-| ⚙️ **Backend** | <img height="36" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel" /> | C#, .NET, ASP.NET Core, Entity Framework Core, APIs REST, JWT, Windows Forms, PHP/Laravel |
-| 🗄️ **Banco de dados** | <img height="36" src="https://skillicons.dev/icons?i=postgres,mysql" /> | PostgreSQL, SQL Server (consultas avançadas e procedures), MySQL |
-| 🎨 **Front-end** | <img height="36" src="https://skillicons.dev/icons?i=html,css,bootstrap" /> | Blazor, HTML, CSS, Bootstrap |
-| 🧰 **Ferramentas** | <img height="36" src="https://skillicons.dev/icons?i=git,github,docker,visualstudio,vscode" /> | Git, GitHub, Docker, Visual Studio, VS Code |
-| 📖 **Estudando** | | Azure DevOps (CI/CD), Clean Architecture, Design Patterns |
+<div align="center">
+
+**⚙️ Backend**
+`C#` · `.NET` · `ASP.NET Core` · `Entity Framework Core` · `APIs REST` · `JWT` · `Windows Forms` · `PHP/Laravel`
+
+**🗄️ Banco de dados**
+`PostgreSQL` · `SQL Server` · `MySQL`
+
+**🎨 Front-end**
+`Blazor` · `HTML` · `CSS` · `Bootstrap`
+
+**🧰 Ferramentas**
+`Git` · `GitHub` · `Docker` · `Visual Studio` · `VS Code`
+
+**📖 Estudando**
+`Azure DevOps (CI/CD)` · `Clean Architecture` · `Design Patterns`
+
+<br>
+
+<img height="42" src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,postgres,mysql,blazor,html,css,bootstrap,docker,git,github,visualstudio,vscode" />
+
+</div>
 
 ---
 

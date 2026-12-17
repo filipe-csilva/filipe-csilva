@@ -59,13 +59,14 @@ Controle de alunos, planos, mensalidades e gestão por unidade.
 
 ## 🛠️ Tecnologias
 
-**Backend:** C# · .NET · ASP.NET Core · Entity Framework Core · APIs REST · JWT · Windows Forms · PHP/Laravel
-**Banco de dados:** PostgreSQL · SQL Server (consultas avançadas e procedures) · MySQL
-**Front:** Blazor · HTML · CSS · Bootstrap
-**Ferramentas:** Git · GitHub · Docker · Azure DevOps · Visual Studio · VS Code
+**Backend:** C# · .NET · ASP.NET Core · Entity Framework Core · APIs REST · JWT · Windows Forms · PHP/Laravel  
+**Banco de dados:** PostgreSQL · SQL Server (consultas avançadas e procedures) · MySQL  
+**Front:** Blazor · HTML · CSS · Bootstrap  
+**Ferramentas:** Git · GitHub · Docker · Visual Studio · VS Code  
+**Estudando:** Azure DevOps (CI/CD)
 
 <div align="center">
-<img height="40" src="https://skillicons.dev/icons?i=cs,dotnet,postgres,mysql,php,laravel,docker,azure,git,github,visualstudio,vscode" />
+<img height="40" src="https://skillicons.dev/icons?i=cs,dotnet,postgres,mysql,php,laravel,docker,git,github,visualstudio,vscode" />
 </div>
 
 ---

@@ -8,7 +8,7 @@
 
 <p>
 <a href="https://www.linkedin.com/in/filipepaulocs"><img height="28" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:filipepaulocs@gmail.com"><img height="26" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="mailto:filipepaulocs@gmail.com"><img height="27" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://cursos.alura.com.br/user/filipe-csilva"><img height="28" src="https://img.shields.io/badge/Alura-1E6BF1?style=for-the-badge&logo=alura&logoColor=white"></a>
 </p>
 

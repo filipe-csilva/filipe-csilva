@@ -7,9 +7,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=820&lines=C%23+%7C+.NET+%7C+ASP.NET+Core;APIs+REST+com+Entity+Framework+Core;PostgreSQL+%7C+SQL+Server+%7C+Blazor;Aberto+a+vagas+.NET+J%C3%BAnior" />
 
 <p>
-<a href="https://www.linkedin.com/in/filipepaulocs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:filipepaulocs@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://cursos.alura.com.br/user/filipe-csilva"><img src="https://img.shields.io/badge/Alura-1E6BF1?style=for-the-badge&logo=alura&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/filipepaulocs"><img height="28" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:filipepaulocs@gmail.com"><img height="28" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://cursos.alura.com.br/user/filipe-csilva"><img height="28" src="https://img.shields.io/badge/Alura-1E6BF1?style=for-the-badge&logo=alura&logoColor=white"></a>
 </p>
 
 </div>

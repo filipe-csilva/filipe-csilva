@@ -1,190 +1,94 @@
 <div align="center">
 
-# 👋 Olá, eu sou Filipe Silva
+# Olá, eu sou o Filipe Silva 👋
 
-### Desenvolvedor .NET | ASP.NET Core | Blazor | SQL Server | PostgreSQL
+### Desenvolvedor Backend .NET Júnior · C# · ASP.NET Core · SQL
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Desenvolvedor+.NET;Backend+com+ASP.NET+Core;Blazor+%7C+SQL+Server+%7C+PostgreSQL;PHP+%7C+Laravel;Sempre+aprendendo+e+evoluindo;Bem-vindo+ao+meu+GitHub!" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Desenvolvedor+Backend+.NET;APIs+REST+com+ASP.NET+Core;Entity+Framework+Core+%7C+PostgreSQL+%7C+SQL+Server;Aberto+a+vagas+.NET+J%C3%BAnior" />
 
-<br>
-
-<p>
-  <img height="25em" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-  <img height="24.1em" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
-  <img height="25em" src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white">
-  <img height="24em" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white">
-  <img height="25em" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img height="25em" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-</p>
+<a href="https://www.linkedin.com/in/filipepaulocs"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:filipepaulocs@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://cursos.alura.com.br/user/filipe-csilva"><img src="https://img.shields.io/badge/Alura-051933?style=for-the-badge&logo=alura&logoColor=white"></a>
 
 </div>
 
 ---
 
-## 🚀 Sobre Mim
+## 💼 Sobre mim
 
-🎓 Cursando **Análise e Desenvolvimento de Sistemas**
+Sou desenvolvedor backend com foco em **C# e .NET**, vindo do suporte técnico a sistemas de gestão (ERP/PDV). Essa experiência me ensinou a investigar problemas a fundo, escrever consultas SQL para análise de dados e entender rotinas fiscais (NFC-e, SAT) do dia a dia do varejo.
 
-💻 Desenvolvedor focado em Backend, apaixonado por tecnologia e por transformar ideias em soluções reais.
+Hoje desenvolvo o **UpSoluctions**, um ecossistema de gestão para comércio e food service: API REST, sistema web em Blazor e aplicativos desktop que consomem a mesma API.
 
-### Atualmente trabalhando com:
-
-- ASP.NET Core
-- Blazor Server
-- Entity Framework Core
-- SQL Server
-- PostgreSQL
-- PHP
-- APIs REST
-- Autenticação JWT
-
-### Estudando atualmente:
-
-- Clean Architecture
-- Design Patterns
-- Laravel
-- Arquitetura de Software
-- Boas práticas Backend
-- Microsserviços
-
-🎯 Buscando oportunidades como **Desenvolvedor .NET Júnior**
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
+- 📚 Mais de **120 cursos concluídos na Alura** (.NET, SQL, testes, arquitetura)
+- 🎯 Em busca de uma vaga de **Desenvolvedor .NET Júnior** (remoto ou João Pessoa-PB)
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## 🚀 Projetos em destaque
+
+### 🍔 UpSoluctions 2.0 · ERP/PDV web
+Sistema de gestão para comércio e restaurantes.
+- Mesas e comandas com mapa do salão em tempo real
+- Painel da cozinha (Novos, Em preparo, Prontos) com aviso sonoro
+- Caixa com PIX por QR Code e confirmação de pagamento
+- Dashboard de vendas, estoque, produção própria e perfis de acesso
+
+`C#` `ASP.NET Core Web API` `EF Core` `Blazor` `.NET Aspire` `PostgreSQL` `JWT`
+
+### 🖥️ UpSoluctions Terminal e Cozinha · desktop
+Aplicativos **Windows Forms** que consomem a API do UpSoluctions 2.0: um terminal de caixa e um painel de pedidos para a cozinha, com login por token e área administrativa protegida.
+
+`C#` `WinForms` `HttpClient` `REST`
+
+### 🏋️ UpSoluctions Gym · gestão de academias
+Controle de alunos, planos, mensalidades e gestão por unidade.
+
+`PHP` `Laravel` `MySQL`
+
+> Os projetos UpSoluctions são privados; demonstrações e prints estão no meu [LinkedIn](https://www.linkedin.com/in/filipepaulocs).
+
+### Outros repositórios públicos
+- [Projeto-InventoryPro](https://github.com/filipe-csilva/Projeto-InventoryPro) · controle de estoque
+- [Sistema-Escolar](https://github.com/filipe-csilva/Sistema-Escolar) · gestão escolar
+- [balta-desafio-caca-aos-bugs-2025](https://github.com/filipe-csilva/balta-desafio-caca-aos-bugs-2025) · desafio de correção de bugs do balta.io
+- [Trilha .NET da DIO](https://github.com/filipe-csilva?tab=repositories&q=trilha-net) · fundamentos, POO, API, banco de dados e testes unitários
+
+---
+
+## 🛠️ Tecnologias
+
+**Backend:** C# · .NET · ASP.NET Core · Entity Framework Core · APIs REST · JWT · Windows Forms · PHP/Laravel
+**Banco de dados:** PostgreSQL · SQL Server (consultas avançadas e procedures) · MySQL
+**Front:** Blazor · HTML · CSS · Bootstrap
+**Ferramentas:** Git · GitHub · Docker · Azure DevOps · Visual Studio · VS Code
 
 <div align="center">
-
-<img  height="40em"  src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel,mysql,postgres,bootstrap,html,css,git,github,visualstudio,vscode" />
-
+<img height="40" src="https://skillicons.dev/icons?i=cs,dotnet,postgres,mysql,php,laravel,docker,azure,git,github,visualstudio,vscode" />
 </div>
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=filipe-csilva&show_icons=true&theme=tokyonight&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filipe-csilva&layout=compact&theme=tokyonight"/>
-
+<img height="165" src="https://streak-stats.demolab.com?user=filipe-csilva&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=filipe-csilva&layout=compact&theme=tokyonight&hide_border=true"/>
 </div>
 
----
-
-## 🔥 Sequência de Contribuições
-
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=filipe-csilva&theme=tokyonight"/>
-
-</div>
-
----
-
-## 🏆 Conquistas
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=filipe-csilva&theme=tokyonight&row=1&column=7"/>
-
-</div>
-
----
-
-## 🚀 Projetos em Destaque
-
-### 📋 Sistema de Gestão Empresarial
-
-Sistema desenvolvido em Blazor Server com:
-
-- Controle de usuários
-- Controle de permissões
-- Cadastro de clientes
-- Autenticação JWT
-- SQL Server
-- Entity Framework Core
-
----
-
-### 👥 Sistema de Cadastro de Clientes
-
-Aplicação completa contendo:
-
-- Pessoa Física e Jurídica
-- Consulta automática de CEP
-- Endereços
-- Telefones
-- Tipos de clientes
-- Integração com APIs externas
-
----
-
-### 🎬 Controle de Séries
-
-Projeto desenvolvido em PHP para gerenciamento de séries e episódios.
-
-**Tecnologias**
-
-- PHP
-- MySQL
-- Bootstrap
-
----
-
-## 📈 Atividade
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=filipe-csilva&theme=tokyo-night"/>
-
-</div>
-
----
-
-## 🏅 Certificações
-
-- ✔️ Certificação em C#
-- ✔️ Certificação em SQL Server
-
----
-
-## 📫 Onde me Encontrar
-
-<div align="center">
-  <a href="mailto:filipepaulocs@gmail.com"><img height="24.1em" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/filipepaulocs"><img height="25em" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://instagram.com/filipeleasing"><img height="24.1em" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://discord.gg/FXjhvbCcrQ"><img height="25em" src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-</div>
-
----
-
-## 🐍 Minhas Contribuições
-
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/output/github-contribution-grid-snake.svg">
   <img alt="snake animation" src="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/output/github-contribution-grid-snake.svg">
 </picture>
-
 </div>
 
 ---
 
 <div align="center">
 
-## 💡 Filosofia
-
-"A evolução acontece uma linha de código por vez."
-
-✨ Aberto para oportunidades, networking e colaboração em projetos.
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=filipe-csilva&color=blueviolet&style=for-the-badge&label=VISITANTES"/>
+*"A evolução acontece uma linha de código por vez."*
 
 </div>

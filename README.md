@@ -120,10 +120,5 @@ Controle de alunos, planos, mensalidades e gestão por unidade.
 
 *"A evolução acontece uma linha de código por vez."*
 
-<br><br>
-
-<sub>Desenvolvido por</sub>
-<br>
-<img src="https://raw.githubusercontent.com/filipe-csilva/filipe-csilva/main/assets/logicsharp.png" height="48" alt="LogicSharp Tecnologia">
 
 </div>
